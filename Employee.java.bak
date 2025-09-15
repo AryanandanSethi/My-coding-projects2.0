@@ -1,0 +1,29 @@
+class Employee
+{
+	int    empId;
+	String empName;
+	String department;
+	double salary;
+	
+	public Employee(int empId,String empName,String department,double salary){
+		this.empId=empId;
+		this.empName=empName;
+		this.department=department;
+		this.salary=salary;
+	}
+	@override
+		public String toString(){
+		return empId+"  "+empName+"  "+department+"  "+salary;
+	}
+
+	public static void main(String[] args) 
+	{
+		Employee e1 = new Employee(101,"Ayesha","JavaDevloper",40000.00);
+		Employee e2 = new Employee(102,"Adyasha","SoftwareEngineer",450000.00);
+		Employee e3 = new Employee(103,"Manisha","AIEngineer",50000.00);
+		
+		System.out.println(e1);
+		System.out.println(e2);
+		System.out.println(e3);
+	}
+}
